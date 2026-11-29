@@ -397,7 +397,7 @@
 <li class="toctree-l1"><a class="reference internal" href="../user_guide/basics.html">Basics</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../user_guide/runtime.html">Runtime</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../user_guide/differentiability.html">Differentiability</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../user_guide/forward_mode_jets.html">Forward-Mode Jets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../user_guide/forward_mode_jets.html">Forward-mode jets</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../user_guide/programming_model.html">Programming Model</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -411,6 +411,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../user_guide/interoperability/pytorch.html">PyTorch Interoperability</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../user_guide/interoperability/jax.html">JAX Interoperability</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../user_guide/interoperability/array_function_overrides.html">Array Function Overrides</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../user_guide/interoperability/cutile.html">cuTile Python Interoperability</a></li>
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../user_guide/execution_and_performance.html">Execution and Performance</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -675,7 +676,7 @@ when the change affects users.</p></li>
 <li><p>Use imperative mood in commit messages (e.g. “Fix array bounds check”, not “Fixed array bounds check”).</p></li>
 <li><p>Keep the subject line under ~50 characters. Use the body to explain <em>why</em> the change
 was made, not <em>what</em> changed (the diff shows that).</p></li>
-<li><p>Reference related GitHub issues in the commit message, e.g. <code class="docutils literal notranslate"><span class="pre">(GH-1234)</span></code>.</p></li>
+<li><p>Reference related GitHub issues in the commit message, e.g. <code class="docutils literal notranslate"><span class="pre">[GH-1234]</span></code>.</p></li>
 <li><p>Sign off every commit with <code class="docutils literal notranslate"><span class="pre">git</span> <span class="pre">commit</span> <span class="pre">--signoff</span></code> (or <code class="docutils literal notranslate"><span class="pre">-s</span></code>) to certify the
 Developer Certificate of Origin.</p></li>
 <li><p><strong>Clean up your commit history</strong> before the pull request can be merged.
